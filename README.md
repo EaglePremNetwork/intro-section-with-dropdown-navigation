@@ -1,10 +1,14 @@
 <h1 align=center> <b><i>Intro Section with Dropdown Navigation</i></b></h1>
 
-<div align=center>
+<p align="center">
+  React &bull; TypeScript &bull; Tailwind CSS &bull; Vite
+</p>
+
+<h3 align=center>
 
 [Live Demo](https://intro-section-with-dropdown-navigat-neon-six.vercel.app/)
 
-</div>
+</h3>
 
 ![Intro Section with Dropdown Navigation-1](https://github.com/user-attachments/assets/9b843bd4-2c2b-46b9-a455-168c16bbd98f)
 
